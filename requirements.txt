@@ -1,4 +1,4 @@
-# QoS Buddy - Core Dependencies
+# QoS Buddy - Runtime Dependencies
 datasets>=3.0.0
 huggingface-hub>=0.20.0
 numpy>=1.24.0
@@ -8,11 +8,3 @@ lightgbm>=4.0.0
 plotly>=5.15.0
 streamlit>=1.30.0
 joblib>=1.3.0
-pyyaml>=6.0.0
-
-# Exploratory Data Analysis & Plotting
-matplotlib>=3.7.0
-seaborn>=0.13.0
-
-# Development & Testing
-pytest>=7.4.0

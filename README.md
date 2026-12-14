@@ -23,7 +23,7 @@
 
 ## 🚀 Quickstart
 
-Pre-trained model artifacts (`artifacts/models/*.joblib`) and 22 curated TelecomTS demo scenarios (`data/demo_samples.json`) are included in this repository, so you can run the full dashboard **immediately offline** without downloading the dataset first.
+Pre-trained model artifacts (`artifacts/models/*.joblib`) and 22 curated TelecomTS demo scenarios (`data/demo_samples.json`) are included in this repository, so you can launch the full dashboard **immediately offline** without downloading the dataset first.
 
 ### Prerequisites
 
@@ -33,7 +33,7 @@ Pre-trained model artifacts (`artifacts/models/*.joblib`) and 22 curated Telecom
 ### 1. Clone the Repository
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/duyfakeclone/qos_buddy.git
 cd qos_buddy
 ```
 
@@ -76,38 +76,6 @@ Open `http://localhost:8501` in your browser. From the sidebar, you can switch b
 1. **Curated Scenarios (Instant — Offline):** Explore 22 pre-packaged normal and anomalous 5G scenarios with zero network latency.
 2. **Upload Custom JSON Sample (Offline):** Upload your own 128-step TelecomTS-formatted JSON telemetry sample.
 3. **Stream Live TelecomTS Sample (Online):** Stream fresh recording windows directly from `Govisha/TelecomTS` on Hugging Face Hub.
-
----
-
-## 🧪 Running Tests
-
-Run the unit and integration test suite (41 tests covering data loading, validation, preprocessing, feature extraction, models, health scoring, TreeSHAP attribution, evaluation, and UI components). Tests use synthetic/local data and run completely offline:
-
-```bash
-pytest
-```
-
----
-
-## 🔁 Reproducing Training, Demo Data & EDA
-
-The repository ships with pre-trained models and pre-computed summaries. To regenerate them from `Govisha/TelecomTS` (requires an internet connection to Hugging Face Hub):
-
-```bash
-# 1. Retrain all 4 anomaly baselines + root-cause classifier and update benchmarks
-#    Writes artifacts/models/*.joblib, artifacts/baseline_comparison.csv, artifacts/experiments.json
-python scripts/train_baseline_experiments.py
-
-# 2. Re-extract the 22 curated offline demo scenarios
-#    Writes data/demo_samples.json
-python scripts/prepare_demo_samples.py
-
-# 3. Re-run exploratory data analysis and regenerate plots
-#    Writes data/eda_summary.json and notebooks/figures/*.png
-python scripts/run_eda_analysis.py
-```
-
-You can also inspect the full exploratory analysis directly in [notebooks/exploratory_analysis.ipynb](notebooks/exploratory_analysis.ipynb).
 
 ---
 
@@ -211,36 +179,21 @@ qos_buddy/
 │       ├── diagnostics.py              # Root causes & TreeSHAP explainability
 │       ├── historical_comparison.py    # Similar incident retrieval & overlay
 │       └── model_info.py               # Benchmark tables & methodology
-├── artifacts/                          # Persisted models, benchmarks & sample report
+├── artifacts/                          # Persisted runtime models & benchmark table
 │   ├── baseline_comparison.csv         # Held-out test evaluation metrics
-│   ├── experiments.json                # Full experiment metrics log
-│   ├── sample_diagnostic_report.json   # Example structured diagnostic report
-│   └── models/                         # Pre-trained model artifacts (.joblib)
-├── configs/
-│   └── config.yaml                     # Default dataset, KPI, and model configuration
+│   └── models/                         # Pre-trained LightGBM & Random Forest (.joblib)
 ├── data/
 │   ├── cache/                          # Local Hugging Face cache directory (gitignored)
-│   ├── demo_samples.json               # 22 curated TelecomTS scenarios for offline demo
-│   └── eda_summary.json                # EDA statistical summary census
-├── notebooks/
-│   ├── exploratory_analysis.ipynb      # Exploratory data analysis notebook
-│   └── figures/                        # Generated EDA figures
-├── scripts/                            # Reproducible data & training scripts
-│   ├── train_baseline_experiments.py   # Training & held-out benchmark pipeline
-│   ├── prepare_demo_samples.py         # Curated demo sample extraction script
-│   └── run_eda_analysis.py             # EDA statistical analysis & plotting script
+│   └── demo_samples.json               # 22 curated TelecomTS scenarios for offline demo
 ├── src/                                # Core ML & Analytical Engine
 │   ├── data/                           # Loader, schema validation, preprocessing
 │   ├── features/                       # 200-feature extraction engine
 │   ├── models/                         # Anomaly detection, root-cause classifier, severity
 │   ├── scoring/                        # 3GPP-aligned health scoring
 │   ├── diagnostics/                    # TreeSHAP attribution, retrieval, reporting
-│   ├── evaluation/                     # Evaluation metrics & temporal block splitting
 │   └── utils/                          # Structured logging utilities
-├── tests/                              # Unit & integration test suite (41 tests)
-├── pyproject.toml                      # Pytest configuration
-├── requirements.txt                    # Python dependencies
-└── README.md                           # Documentation & setup guide
+├── requirements.txt                    # Runtime Python dependencies
+└── README.md                           # Documentation & launch guide
 ```
 
 ---

@@ -61,8 +61,7 @@ def main():
         missing = ", ".join(models_info.get("missing_models", []))
         st.error(
             f"Required trained model artifacts were not found ({missing}).\n\n"
-            "Run the training script from the repository root to generate them:\n"
-            "```bash\npython scripts/train_baseline_experiments.py\n```"
+            "Please ensure the pre-trained `.joblib` files exist in `artifacts/models/`."
         )
         return
 
