@@ -1,0 +1,41 @@
+# QoS Buddy Default Configuration
+dataset:
+  name: "Govisha/TelecomTS"
+  cache_dir: "data/cache"
+  sampling_rate_hz: 10
+  default_split: "train"
+  max_samples_preview: 50
+
+kpis:
+  channels:
+    - RSRP
+    - UL_SNR
+    - DL_BLER
+    - DL_MCS
+    - UL_BLER
+    - UL_MCS
+    - UL_NPRB
+    - TX_Bytes
+    - RX_Bytes
+    - Estimated_UL_Buffer
+    - UL_NumberOfPackets
+    - DL_NumberOfPackets
+    - PRBs_DL_Current
+    - PRBs_UL_Current
+    - PRB_Utilization_DL
+    - PRB_Utilization_UL
+    - UL_Protocol
+    - DL_Protocol
+
+models:
+  random_seed: 42
+  anomaly_detection:
+    isolation_forest:
+      n_estimators: 100
+      contamination: 0.1
+    pca:
+      n_components: 0.95
+  severity:
+    threshold_mild: 0.3
+    threshold_moderate: 0.6
+    threshold_critical: 0.85

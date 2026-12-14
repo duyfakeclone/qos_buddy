@@ -1,0 +1,759 @@
+{
+  "total_dataset_census": {
+    "total_samples": 32000,
+    "normal_samples": 30765,
+    "anomalous_samples": 1235,
+    "anomaly_rate_pct": 3.86,
+    "sequence_length": 128,
+    "sampling_rate_hz": 10,
+    "duration_seconds": 12.8,
+    "total_files": 33,
+    "normal_files": 21,
+    "anomalous_files": 12
+  },
+  "kpi_statistics": {
+    "RSRP": {
+      "all": {
+        "mean": -104.25581168617099,
+        "std": 12.665719575900038,
+        "median": -105.0,
+        "min": -138.0,
+        "max": -71.0,
+        "q25": -113.0,
+        "q75": -102.0,
+        "iqr": 11.0,
+        "zero_pct": 0.0
+      },
+      "normal": {
+        "mean": -106.70683532575347,
+        "std": 8.335911405539344,
+        "median": -105.0
+      },
+      "anomalous": {
+        "mean": -99.96652031690164,
+        "std": 17.048228232188865,
+        "median": -106.0
+      },
+      "temporal": {
+        "lag1_autocorr": 0.8417983049484514,
+        "mean_abs_diff": 0.2078275790783763
+      }
+    },
+    "DL_BLER": {
+      "all": {
+        "mean": 0.05469220287021936,
+        "std": 0.18691656971552018,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 1.0497276,
+        "q25": 0.0,
+        "q75": 0.0023248203108782754,
+        "iqr": 0.0023248203108782754,
+        "zero_pct": 52.209280303030305
+      },
+      "normal": {
+        "mean": 0.08015301017976613,
+        "std": 0.22559282106349435,
+        "median": 0.0
+      },
+      "anomalous": {
+        "mean": 0.010135790078512497,
+        "std": 0.06243423204310408,
+        "median": 0.00063
+      },
+      "temporal": {
+        "lag1_autocorr": 0.8198735632330949,
+        "mean_abs_diff": 0.0020434241209925388
+      }
+    },
+    "DL_MCS": {
+      "all": {
+        "mean": 6.714680965909092,
+        "std": 0.9488209791578052,
+        "median": 7.0,
+        "min": 0.0,
+        "max": 11.0,
+        "q25": 7.0,
+        "q75": 7.0,
+        "iqr": 0.0,
+        "zero_pct": 1.1770833333333333
+      },
+      "normal": {
+        "mean": 6.783162946428571,
+        "std": 0.5410299868424552,
+        "median": 7.0
+      },
+      "anomalous": {
+        "mean": 6.5948375,
+        "std": 1.3931619909288186,
+        "median": 7.0
+      },
+      "temporal": {
+        "lag1_autocorr": 0.8505944569567832,
+        "mean_abs_diff": 0.006731758530183725
+      }
+    },
+    "UL_BLER": {
+      "all": {
+        "mean": 0.0835943534647371,
+        "std": 0.0864873245498853,
+        "median": 0.07951,
+        "min": 0.0,
+        "max": 0.999994988179738,
+        "q25": 0.035917225,
+        "q75": 0.11184909719649688,
+        "iqr": 0.07593187219649689,
+        "zero_pct": 12.513257575757574
+      },
+      "normal": {
+        "mean": 0.07648038121494301,
+        "std": 0.04863057111965714,
+        "median": 0.07994769999999995
+      },
+      "anomalous": {
+        "mean": 0.09604380490187675,
+        "std": 0.12723196108020796,
+        "median": 0.07803814579366015
+      },
+      "temporal": {
+        "lag1_autocorr": 0.9198935974425102,
+        "mean_abs_diff": 0.0060264339365222255
+      }
+    },
+    "UL_MCS": {
+      "all": {
+        "mean": 14.071032339015153,
+        "std": 4.41983992278404,
+        "median": 15.0,
+        "min": 0.0,
+        "max": 27.0,
+        "q25": 9.35,
+        "q75": 16.0,
+        "iqr": 6.65,
+        "zero_pct": 0.7859848484848485
+      },
+      "normal": {
+        "mean": 14.20084069940476,
+        "std": 3.8768950242063016,
+        "median": 15.0
+      },
+      "anomalous": {
+        "mean": 13.843867708333335,
+        "std": 5.228485981181892,
+        "median": 15.0
+      },
+      "temporal": {
+        "lag1_autocorr": 0.924873982602519,
+        "mean_abs_diff": 0.09695891195418754
+      }
+    },
+    "UL_NPRB": {
+      "all": {
+        "mean": 15.462111098792858,
+        "std": 10.36922082777701,
+        "median": 14.529486267532588,
+        "min": 0.1,
+        "max": 106.0,
+        "q25": 6.159892135093539,
+        "q75": 20.59,
+        "iqr": 14.43010786490646,
+        "zero_pct": 0.0
+      },
+      "normal": {
+        "mean": 15.423454464285715,
+        "std": 9.187929984982386,
+        "median": 15.26
+      },
+      "anomalous": {
+        "mean": 15.529760209180358,
+        "std": 12.163192205465599,
+        "median": 12.47
+      },
+      "temporal": {
+        "lag1_autocorr": 0.26801465951454645,
+        "mean_abs_diff": 3.7503542726158963
+      }
+    },
+    "UL_SNR": {
+      "all": {
+        "mean": 19.817745548471997,
+        "std": 3.0884416769405694,
+        "median": 20.195,
+        "min": -0.8443856370448793,
+        "max": 57.11,
+        "q25": 18.985,
+        "q75": 21.405,
+        "iqr": 2.4200000000000017,
+        "zero_pct": 0.0
+      },
+      "normal": {
+        "mean": 20.345227901785712,
+        "std": 2.0806213476941013,
+        "median": 20.295
+      },
+      "anomalous": {
+        "mean": 18.894651430172992,
+        "std": 4.1612564546895205,
+        "median": 19.905
+      },
+      "temporal": {
+        "lag1_autocorr": 0.22915954382799644,
+        "mean_abs_diff": 1.3520849127880115
+      }
+    },
+    "TX_Bytes": {
+      "all": {
+        "mean": 197634.16710227274,
+        "std": 182561.44591989336,
+        "median": 123813.0,
+        "min": 0.0,
+        "max": 1046545.0,
+        "q25": 306.0,
+        "q75": 401438.0,
+        "iqr": 401132.0,
+        "zero_pct": 19.80965909090909
+      },
+      "normal": {
+        "mean": 234521.2104017857,
+        "std": 178657.30805524322,
+        "median": 265964.0
+      },
+      "anomalous": {
+        "mean": 133081.841328125,
+        "std": 171021.83490280807,
+        "median": 37159.0
+      },
+      "temporal": {
+        "lag1_autocorr": 0.17779669862250544,
+        "mean_abs_diff": 17069.002576950606
+      }
+    },
+    "RX_Bytes": {
+      "all": {
+        "mean": 3580.794460227273,
+        "std": 3509.203604422147,
+        "median": 3364.0,
+        "min": 0.0,
+        "max": 104123.0,
+        "q25": 236.0,
+        "q75": 5597.0,
+        "iqr": 5361.0,
+        "zero_pct": 0.11174242424242424
+      },
+      "normal": {
+        "mean": 4267.357202380952,
+        "std": 3497.655643724676,
+        "median": 4496.5
+      },
+      "anomalous": {
+        "mean": 2379.3096614583333,
+        "std": 3191.809933898919,
+        "median": 1298.0
+      },
+      "temporal": {
+        "lag1_autocorr": 0.1647216604017009,
+        "mean_abs_diff": 1220.7733715103793
+      }
+    },
+    "Estimated_UL_Buffer": {
+      "all": {
+        "mean": 2591.3098257799616,
+        "std": 18424.89689087659,
+        "median": 245.14,
+        "min": 0.0,
+        "max": 207501.3561962249,
+        "q25": 48.26,
+        "q75": 448.655,
+        "iqr": 400.395,
+        "zero_pct": 21.197916666666668
+      },
+      "normal": {
+        "mean": 413.43554285714293,
+        "std": 1009.2900541119915,
+        "median": 254.46
+      },
+      "anomalous": {
+        "mean": 6402.589820894896,
+        "std": 30148.83513251505,
+        "median": 212.875
+      },
+      "temporal": {
+        "lag1_autocorr": 0.29304690413320506,
+        "mean_abs_diff": 154.62365881443236
+      }
+    },
+    "PRBs_DL_Current": {
+      "all": {
+        "mean": 32.759890112631474,
+        "std": 27.75022565573394,
+        "median": 35.72629346051825,
+        "min": 0.0,
+        "max": 106.0,
+        "q25": 0.05,
+        "q75": 62.29,
+        "iqr": 62.24,
+        "zero_pct": 22.516098484848484
+      },
+      "normal": {
+        "mean": 37.41826908482143,
+        "std": 26.406680074793158,
+        "median": 48.76
+      },
+      "anomalous": {
+        "mean": 24.607726911299043,
+        "std": 28.15981832946514,
+        "median": 10.695
+      },
+      "temporal": {
+        "lag1_autocorr": 0.12628819512090772,
+        "mean_abs_diff": 3.825048445299928
+      }
+    },
+    "PRBs_UL_Current": {
+      "all": {
+        "mean": 1.0611820212015135,
+        "std": 1.6200935021758844,
+        "median": 0.87,
+        "min": 0.0,
+        "max": 96.51,
+        "q25": 0.05,
+        "q75": 1.61,
+        "iqr": 1.56,
+        "zero_pct": 12.559659090909092
+      },
+      "normal": {
+        "mean": 1.2304473586309523,
+        "std": 1.8419231066379596,
+        "median": 1.08
+      },
+      "anomalous": {
+        "mean": 0.7649676806999958,
+        "std": 1.0690463478129943,
+        "median": 0.42
+      },
+      "temporal": {
+        "lag1_autocorr": 0.06622532197000348,
+        "mean_abs_diff": 0.5982673981179387
+      }
+    },
+    "PRB_Utilization_DL": {
+      "all": {
+        "mean": 32.758633184469744,
+        "std": 26.947495931201246,
+        "median": 38.5094,
+        "min": 0.0,
+        "max": 100.0,
+        "q25": 1.6980000000000002,
+        "q75": 59.2829,
+        "iqr": 57.5849,
+        "zero_pct": 18.927083333333332
+      },
+      "normal": {
+        "mean": 35.30019621577381,
+        "std": 24.911926555649906,
+        "median": 46.0
+      },
+      "anomalous": {
+        "mean": 28.310897879687612,
+        "std": 29.66170981975018,
+        "median": 14.991950425183777
+      },
+      "temporal": {
+        "lag1_autocorr": 0.1959896924774378,
+        "mean_abs_diff": 3.6861608008423907
+      }
+    },
+    "PRB_Utilization_UL": {
+      "all": {
+        "mean": 2.214919794819825,
+        "std": 6.374135010067854,
+        "median": 0.9907,
+        "min": 0.0,
+        "max": 91.0472,
+        "q25": 0.10785789844276696,
+        "q75": 1.7735,
+        "iqr": 1.6656421015572331,
+        "zero_pct": 10.756628787878787
+      },
+      "normal": {
+        "mean": 1.1608658883928573,
+        "std": 1.7376721372961461,
+        "median": 1.019
+      },
+      "anomalous": {
+        "mean": 4.0595141310670195,
+        "std": 10.054870917499562,
+        "median": 0.9152
+      },
+      "temporal": {
+        "lag1_autocorr": 0.15141594714579246,
+        "mean_abs_diff": 0.6092497025779543
+      }
+    },
+    "UL_NumberOfPackets": {
+      "all": {
+        "mean": 72.77120554850647,
+        "std": 474.15695893351216,
+        "median": 20.0,
+        "min": 0.0,
+        "max": 10647.07992483297,
+        "q25": 0.0,
+        "q75": 56.0,
+        "iqr": 56.0,
+        "zero_pct": 30.25852272727273
+      },
+      "normal": {
+        "mean": 26.53266369047619,
+        "std": 29.949872382071547,
+        "median": 17.0
+      },
+      "anomalous": {
+        "mean": 153.68865380005946,
+        "std": 778.7229163456753,
+        "median": 25.0
+      },
+      "temporal": {
+        "lag1_autocorr": 0.3142403558516315,
+        "mean_abs_diff": 15.28223019496539
+      }
+    },
+    "DL_NumberOfPackets": {
+      "all": {
+        "mean": 145.2107472736972,
+        "std": 483.0119298545802,
+        "median": 42.88783003798085,
+        "min": 0.0,
+        "max": 9246.19292175028,
+        "q25": 0.0,
+        "q75": 150.0,
+        "iqr": 150.0,
+        "zero_pct": 34.40530303030303
+      },
+      "normal": {
+        "mean": 88.93519345238096,
+        "std": 148.0704536280327,
+        "median": 36.0
+      },
+      "anomalous": {
+        "mean": 243.69296646100062,
+        "std": 766.7900947859738,
+        "median": 52.0
+      },
+      "temporal": {
+        "lag1_autocorr": 0.20473177068571174,
+        "mean_abs_diff": 72.05123619160207
+      }
+    }
+  },
+  "kpi_correlation_matrix": {
+    "RSRP": {
+      "RSRP": 1.0,
+      "DL_BLER": -0.131,
+      "DL_MCS": 0.335,
+      "UL_BLER": -0.156,
+      "UL_MCS": 0.145,
+      "UL_NPRB": -0.061,
+      "UL_SNR": 0.167,
+      "TX_Bytes": 0.03,
+      "RX_Bytes": 0.04,
+      "Estimated_UL_Buffer": 0.046,
+      "PRBs_DL_Current": -0.025,
+      "PRBs_UL_Current": -0.021,
+      "PRB_Utilization_DL": -0.054,
+      "PRB_Utilization_UL": -0.07,
+      "UL_NumberOfPackets": -0.149,
+      "DL_NumberOfPackets": -0.147
+    },
+    "DL_BLER": {
+      "RSRP": -0.131,
+      "DL_BLER": 1.0,
+      "DL_MCS": -0.591,
+      "UL_BLER": -0.098,
+      "UL_MCS": -0.262,
+      "UL_NPRB": -0.117,
+      "UL_SNR": -0.003,
+      "TX_Bytes": -0.285,
+      "RX_Bytes": -0.299,
+      "Estimated_UL_Buffer": -0.016,
+      "PRBs_DL_Current": -0.228,
+      "PRBs_UL_Current": -0.234,
+      "PRB_Utilization_DL": -0.185,
+      "PRB_Utilization_UL": -0.079,
+      "UL_NumberOfPackets": 0.078,
+      "DL_NumberOfPackets": 0.059
+    },
+    "DL_MCS": {
+      "RSRP": 0.335,
+      "DL_BLER": -0.591,
+      "DL_MCS": 1.0,
+      "UL_BLER": 0.129,
+      "UL_MCS": 0.369,
+      "UL_NPRB": 0.186,
+      "UL_SNR": 0.07,
+      "TX_Bytes": 0.265,
+      "RX_Bytes": 0.26,
+      "Estimated_UL_Buffer": 0.112,
+      "PRBs_DL_Current": 0.252,
+      "PRBs_UL_Current": 0.228,
+      "PRB_Utilization_DL": 0.239,
+      "PRB_Utilization_UL": 0.179,
+      "UL_NumberOfPackets": 0.083,
+      "DL_NumberOfPackets": 0.088
+    },
+    "UL_BLER": {
+      "RSRP": -0.156,
+      "DL_BLER": -0.098,
+      "DL_MCS": 0.129,
+      "UL_BLER": 1.0,
+      "UL_MCS": 0.532,
+      "UL_NPRB": 0.536,
+      "UL_SNR": -0.232,
+      "TX_Bytes": 0.488,
+      "RX_Bytes": 0.437,
+      "Estimated_UL_Buffer": 0.531,
+      "PRBs_DL_Current": 0.536,
+      "PRBs_UL_Current": 0.504,
+      "PRB_Utilization_DL": 0.557,
+      "PRB_Utilization_UL": 0.484,
+      "UL_NumberOfPackets": 0.453,
+      "DL_NumberOfPackets": 0.428
+    },
+    "UL_MCS": {
+      "RSRP": 0.145,
+      "DL_BLER": -0.262,
+      "DL_MCS": 0.369,
+      "UL_BLER": 0.532,
+      "UL_MCS": 1.0,
+      "UL_NPRB": 0.433,
+      "UL_SNR": -0.102,
+      "TX_Bytes": 0.528,
+      "RX_Bytes": 0.49,
+      "Estimated_UL_Buffer": 0.642,
+      "PRBs_DL_Current": 0.517,
+      "PRBs_UL_Current": 0.475,
+      "PRB_Utilization_DL": 0.486,
+      "PRB_Utilization_UL": 0.371,
+      "UL_NumberOfPackets": 0.292,
+      "DL_NumberOfPackets": 0.288
+    },
+    "UL_NPRB": {
+      "RSRP": -0.061,
+      "DL_BLER": -0.117,
+      "DL_MCS": 0.186,
+      "UL_BLER": 0.536,
+      "UL_MCS": 0.433,
+      "UL_NPRB": 1.0,
+      "UL_SNR": -0.206,
+      "TX_Bytes": 0.725,
+      "RX_Bytes": 0.717,
+      "Estimated_UL_Buffer": 0.681,
+      "PRBs_DL_Current": 0.743,
+      "PRBs_UL_Current": 0.738,
+      "PRB_Utilization_DL": 0.794,
+      "PRB_Utilization_UL": 0.77,
+      "UL_NumberOfPackets": 0.493,
+      "DL_NumberOfPackets": 0.437
+    },
+    "UL_SNR": {
+      "RSRP": 0.167,
+      "DL_BLER": -0.003,
+      "DL_MCS": 0.07,
+      "UL_BLER": -0.232,
+      "UL_MCS": -0.102,
+      "UL_NPRB": -0.206,
+      "UL_SNR": 1.0,
+      "TX_Bytes": -0.162,
+      "RX_Bytes": -0.106,
+      "Estimated_UL_Buffer": -0.157,
+      "PRBs_DL_Current": -0.207,
+      "PRBs_UL_Current": -0.152,
+      "PRB_Utilization_DL": -0.229,
+      "PRB_Utilization_UL": -0.144,
+      "UL_NumberOfPackets": -0.25,
+      "DL_NumberOfPackets": -0.198
+    },
+    "TX_Bytes": {
+      "RSRP": 0.03,
+      "DL_BLER": -0.285,
+      "DL_MCS": 0.265,
+      "UL_BLER": 0.488,
+      "UL_MCS": 0.528,
+      "UL_NPRB": 0.725,
+      "UL_SNR": -0.162,
+      "TX_Bytes": 1.0,
+      "RX_Bytes": 0.865,
+      "Estimated_UL_Buffer": 0.591,
+      "PRBs_DL_Current": 0.943,
+      "PRBs_UL_Current": 0.798,
+      "PRB_Utilization_DL": 0.897,
+      "PRB_Utilization_UL": 0.603,
+      "UL_NumberOfPackets": 0.404,
+      "DL_NumberOfPackets": 0.374
+    },
+    "RX_Bytes": {
+      "RSRP": 0.04,
+      "DL_BLER": -0.299,
+      "DL_MCS": 0.26,
+      "UL_BLER": 0.437,
+      "UL_MCS": 0.49,
+      "UL_NPRB": 0.717,
+      "UL_SNR": -0.106,
+      "TX_Bytes": 0.865,
+      "RX_Bytes": 1.0,
+      "Estimated_UL_Buffer": 0.599,
+      "PRBs_DL_Current": 0.803,
+      "PRBs_UL_Current": 0.857,
+      "PRB_Utilization_DL": 0.745,
+      "PRB_Utilization_UL": 0.624,
+      "UL_NumberOfPackets": 0.309,
+      "DL_NumberOfPackets": 0.283
+    },
+    "Estimated_UL_Buffer": {
+      "RSRP": 0.046,
+      "DL_BLER": -0.016,
+      "DL_MCS": 0.112,
+      "UL_BLER": 0.531,
+      "UL_MCS": 0.642,
+      "UL_NPRB": 0.681,
+      "UL_SNR": -0.157,
+      "TX_Bytes": 0.591,
+      "RX_Bytes": 0.599,
+      "Estimated_UL_Buffer": 1.0,
+      "PRBs_DL_Current": 0.61,
+      "PRBs_UL_Current": 0.62,
+      "PRB_Utilization_DL": 0.629,
+      "PRB_Utilization_UL": 0.625,
+      "UL_NumberOfPackets": 0.466,
+      "DL_NumberOfPackets": 0.409
+    },
+    "PRBs_DL_Current": {
+      "RSRP": -0.025,
+      "DL_BLER": -0.228,
+      "DL_MCS": 0.252,
+      "UL_BLER": 0.536,
+      "UL_MCS": 0.517,
+      "UL_NPRB": 0.743,
+      "UL_SNR": -0.207,
+      "TX_Bytes": 0.943,
+      "RX_Bytes": 0.803,
+      "Estimated_UL_Buffer": 0.61,
+      "PRBs_DL_Current": 1.0,
+      "PRBs_UL_Current": 0.78,
+      "PRB_Utilization_DL": 0.966,
+      "PRB_Utilization_UL": 0.628,
+      "UL_NumberOfPackets": 0.505,
+      "DL_NumberOfPackets": 0.462
+    },
+    "PRBs_UL_Current": {
+      "RSRP": -0.021,
+      "DL_BLER": -0.234,
+      "DL_MCS": 0.228,
+      "UL_BLER": 0.504,
+      "UL_MCS": 0.475,
+      "UL_NPRB": 0.738,
+      "UL_SNR": -0.152,
+      "TX_Bytes": 0.798,
+      "RX_Bytes": 0.857,
+      "Estimated_UL_Buffer": 0.62,
+      "PRBs_DL_Current": 0.78,
+      "PRBs_UL_Current": 1.0,
+      "PRB_Utilization_DL": 0.749,
+      "PRB_Utilization_UL": 0.815,
+      "UL_NumberOfPackets": 0.364,
+      "DL_NumberOfPackets": 0.335
+    },
+    "PRB_Utilization_DL": {
+      "RSRP": -0.054,
+      "DL_BLER": -0.185,
+      "DL_MCS": 0.239,
+      "UL_BLER": 0.557,
+      "UL_MCS": 0.486,
+      "UL_NPRB": 0.794,
+      "UL_SNR": -0.229,
+      "TX_Bytes": 0.897,
+      "RX_Bytes": 0.745,
+      "Estimated_UL_Buffer": 0.629,
+      "PRBs_DL_Current": 0.966,
+      "PRBs_UL_Current": 0.749,
+      "PRB_Utilization_DL": 1.0,
+      "PRB_Utilization_UL": 0.712,
+      "UL_NumberOfPackets": 0.581,
+      "DL_NumberOfPackets": 0.52
+    },
+    "PRB_Utilization_UL": {
+      "RSRP": -0.07,
+      "DL_BLER": -0.079,
+      "DL_MCS": 0.179,
+      "UL_BLER": 0.484,
+      "UL_MCS": 0.371,
+      "UL_NPRB": 0.77,
+      "UL_SNR": -0.144,
+      "TX_Bytes": 0.603,
+      "RX_Bytes": 0.624,
+      "Estimated_UL_Buffer": 0.625,
+      "PRBs_DL_Current": 0.628,
+      "PRBs_UL_Current": 0.815,
+      "PRB_Utilization_DL": 0.712,
+      "PRB_Utilization_UL": 1.0,
+      "UL_NumberOfPackets": 0.524,
+      "DL_NumberOfPackets": 0.442
+    },
+    "UL_NumberOfPackets": {
+      "RSRP": -0.149,
+      "DL_BLER": 0.078,
+      "DL_MCS": 0.083,
+      "UL_BLER": 0.453,
+      "UL_MCS": 0.292,
+      "UL_NPRB": 0.493,
+      "UL_SNR": -0.25,
+      "TX_Bytes": 0.404,
+      "RX_Bytes": 0.309,
+      "Estimated_UL_Buffer": 0.466,
+      "PRBs_DL_Current": 0.505,
+      "PRBs_UL_Current": 0.364,
+      "PRB_Utilization_DL": 0.581,
+      "PRB_Utilization_UL": 0.524,
+      "UL_NumberOfPackets": 1.0,
+      "DL_NumberOfPackets": 0.775
+    },
+    "DL_NumberOfPackets": {
+      "RSRP": -0.147,
+      "DL_BLER": 0.059,
+      "DL_MCS": 0.088,
+      "UL_BLER": 0.428,
+      "UL_MCS": 0.288,
+      "UL_NPRB": 0.437,
+      "UL_SNR": -0.198,
+      "TX_Bytes": 0.374,
+      "RX_Bytes": 0.283,
+      "Estimated_UL_Buffer": 0.409,
+      "PRBs_DL_Current": 0.462,
+      "PRBs_UL_Current": 0.335,
+      "PRB_Utilization_DL": 0.52,
+      "PRB_Utilization_UL": 0.442,
+      "UL_NumberOfPackets": 0.775,
+      "DL_NumberOfPackets": 1.0
+    }
+  },
+  "context_distribution": {
+    "applications": {
+      "File": 275,
+      "Twitch": 275,
+      "Youtube": 275
+    },
+    "zones": {
+      "A": 300,
+      "B": 225,
+      "C": 225,
+      "In motion": 75
+    },
+    "mobility": {
+      "No": 750,
+      "Yes": 75
+    },
+    "congestion": {
+      "No": 600,
+      "Yes": 225
+    }
+  }
+}
